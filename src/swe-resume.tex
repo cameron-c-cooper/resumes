@@ -1,0 +1,225 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% only for pdflatex
+% \input{glyphtounicode}
+
+% fontawesome
+\usepackage{fontawesome5}
+
+% fixed width
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% custom underilne
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+
+% custom font: helvetica-style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault} 
+%% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - serif
+% \titleformat{\section}{
+%   \vspace{2pt} \scshape \raggedright\large % header section
+% }{}{0em}{}[\color{black} \titlerule \vspace{-5pt}]
+
+% TODO EBSERIES
+% sans serif sections
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large % header section
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+
+% only for pdflatex
+% Ensure that generate pdf is machine readable/ATS parsable
+% \pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% CHANGED default leftmargin  0.15 in
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Cameron Cooper} \\ \vspace{5pt}
+    \small \faPhone* \texttt{816.492.4855} \hspace{1pt} $|$
+    \hspace{1pt} \faEnvelope \hspace{2pt} \texttt{cameron.c.cooper@protonmail.com} \hspace{1pt} $|$ 
+    \hspace{1pt} \faGithub \hspace{2pt} \texttt{\href{https://github.com/cameron-c-cooper}{cameron-c-cooper}} \hspace{1pt} $|$
+    \hspace{1pt} \faMapMarker* \hspace{2pt}\texttt{U.S. Citizen}
+    \\ \vspace{-3pt}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Holland 1916}{Kansas City, MO}
+      {DEV/IT Intern}{\textit{Jan. 2025 -- Aug. 2026}}
+      \resumeItemListStart
+        \resumeItem{Developed a test data framework to allow for efficient and safe replication of production data}
+        \resumeItem{Supported team in managing IT inventory and asset tracking systems for efficient resource allocation \\and increasing the efficiency at which problems were solved}
+         \resumeItem{Created documentation for DEV/IT procedures, ensuring consistency through a transition to new tools}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Iowa State University}{Ames, IA}
+      {Peer Mentor}{\textit{Jan. 2026 -- Present}}
+      \resumeItemListStart
+        \resumeItem{Led a lab section of students with the focus of developing their critical thinking}
+        \resumeItem{Collaborated with a team of other Peer Mentors to achieve a better
+        learning environment and best \\ methods to work with individual students}
+        \resumeItem{Observed students and their behaviors in order to understand the effectiveness of the curriculum}
+    \resumeItemListEnd
+    \resumeSubSubheading
+      {Resident Assistant}{Aug. 2026 -- Present}
+      \resumeItemListStart
+      \resumeItem{Managed a University residence hall floor of ethnically diverse undergraduate students}
+      \resumeItem{Counseled students on various personal and academic issues to improve their well-being}
+      \resumeItem{Worked with a team of other Resident Assistants in an effort to improve the mental health of residents\\under the Know-Connect-Empower (KCE) model}
+      \resumeItem{Communicated with the Hall Council expectations, rules, and opportunities from the Department of Residence.}
+    \resumeItemListEnd
+    
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Icosahedral Quasicrystal Generator}} {}
+          \resumeItemListStart
+            \resumeItem{Developed a procedural 3D geometry generator for Icosahedral Quasicrystal (IQC) structures using \\the Leap71 PicoGK computational geometry library in C\#}
+            \resumeItem{Engineered aperiodic tiling logic using the cut and project method via projecting a 6-dimensional \\hypercube into a 3-dimensional space}
+          \resumeItemListEnd
+          
+        \resumeProjectHeading
+          {\textbf{x86\_64 ELF Debugger}} {}
+          \resumeItemListStart
+              \resumeItem{Designed a system to parse ELF headers and debug information tables to place breakpoints at given source lines}
+            \resumeItem{Implements watchdogs to trigger a breakpoint on a change to a given region of memory of the tracee process}
+            \resumeItem{Maintained a minimal runtime to still allow for relatively quick running of the tracee process}
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+
+
+%-----------EDUCATION-----------
+\section {EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Iowa State University}{Expected Graduation -- May 2029}
+      {Bachelor of Science in Electrical Engineering, Minor in Applied Mathematics}{Ames, IA}
+      	\resumeItemListStart
+    	\resumeItem {\textbf{Coursework}: Embedded Systems (C Programming), Ordinary \& Partial Differential Equations,\\ Multivariable Calculus, Digital Logic, Circuits}
+        \resumeItem 
+            {\textbf{Research}: Developed a method of programmatically generating aperiodic crystalline structures \\ with aerospace engineering applications underneath Prof. Azadeh Sheidaei}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Technical Languages} {: Rust, C/C++, MATLAB, Verilog, C\#, Java, Apex, Python, Bash }\vspace{2pt} \\
+     \textbf{Tools}     {: Jira, GitHub, Linux, OPNSense, gdb, Neovim, Solidworks, StarRez, Workday}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
+
