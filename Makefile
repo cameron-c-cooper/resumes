@@ -10,7 +10,7 @@ AUX_FILES = $(patsubst $(PDF_DIR)/%.pdf, $(PDF_DIR)/%.aux, $(PDF_FILES))
 LOG_FILES = $(patsubst $(PDF_DIR)/%.pdf, $(PDF_DIR)/%.log, $(PDF_FILES))
 OUT_FILES = $(patsubst $(PDF_DIR)/%.pdf, $(PDF_DIR)/%.out, $(PDF_FILES))
 
-all: $(PDF_FILES)
+all: $(PDF_FILES) artifact-removal
 
 artifact-removal:
 	-@rm $(LOG_FILES)

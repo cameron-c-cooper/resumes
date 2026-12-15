@@ -180,9 +180,9 @@
       \resumeProjectHeading
           {\textbf{Radix-2 FFT on FPGA}}{}
           \resumeItemListStart
-            \resumeItem{Implemented a [256]-point radix-2 [decimation-in-time] FFT in SystemVerilog on a Cyclone IV E FPGA (DE2-115)}
-            \resumeItem{Designed [16]-bit fixed-point butterfly units on the FPGA's embedded multipliers, with twiddle factors in on-chip ROM and bit-reversed addressing}
-            \resumeItem{Verified against a [MATLAB] reference with iverilog testbenches; met timing at [50] MHz, [X] $\mu$s per transform}
+            \resumeItem{Implemented a 256-point radix-2 Decimation in Time FFT in SystemVerilog on a Cyclone IV E FPGA (DE2-115)}
+	    \resumeItem{Designed 16-bit (Q1.15 format) fixed-point butterfly units on the FPGA's embedded multipliers, with twiddle factors in on-chip ROM and bit-reversed addressing}
+            \resumeItem{Verified against a Python golden reference with iverilog testbenches; met timing at 50 MHz, 26.3 $\mu$s per transform}
           \resumeItemListEnd
 
         \resumeProjectHeading
