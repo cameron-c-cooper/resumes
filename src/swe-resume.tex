@@ -93,7 +93,7 @@
     \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\ % top row of resume entry
       \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
-    \end{tabular*}\vspace{-4pt}
+    \end{tabular*}\vspace{-8pt}
 }
 
 \newcommand{\resumeSubSubheading}[2]{
@@ -138,16 +138,25 @@
     \\ \vspace{-3pt}
 \end{center}
 
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Cameron Cooper} \\ \vspace{1pt}
+    \small \texttt{816.492.4855} \hspace{1pt} $|$
+    \hspace{1pt} \hspace{1pt} \texttt{cameron.c.cooper@protonmail.com} \hspace{1pt} $|$ 
+	\hspace{1pt} \hspace{1pt} \texttt{\href{https://github.com/cameron-c-cooper}{https://github.com/cameron-c-cooper}} \hspace{1pt} $|$
+    \hspace{1pt} \hspace{1pt}\texttt{U.S. Citizen}
+    \\ \vspace{-3pt}
+\end{center}
+
 %-----------EXPERIENCE-----------
 \section{EXPERIENCE}
   \resumeSubHeadingListStart
-
     \resumeSubheading
       {Holland 1916}{Kansas City, MO}
       {DEV/IT Intern}{\textit{Jan. 2025 -- Aug. 2026}}
       \resumeItemListStart
         \resumeItem{Developed a test data framework to allow for efficient and safe replication of production data}
-        \resumeItem{Supported team in managing IT inventory and asset tracking systems for efficient resource allocation \\and increasing the efficiency at which problems were solved}
+        \resumeItem{Supported team in managing IT inventory and asset tracking systems for efficient resource allocation and increasing the efficiency at which problems were solved}
          \resumeItem{Created documentation for DEV/IT procedures, ensuring consistency through a transition to new tools}
       \resumeItemListEnd
       
@@ -157,23 +166,26 @@
       \resumeItemListStart
         \resumeItem{Led a lab section of students with the focus of developing their critical thinking}
         \resumeItem{Collaborated with a team of other Peer Mentors to achieve a better
-        learning environment and best \\ methods to work with individual students}
-        \resumeItem{Observed students and their behaviors in order to understand the effectiveness of the curriculum}
+        learning environment and best methods to work with individual students}
     \resumeItemListEnd
-    \resumeSubSubheading
-      {Resident Assistant}{Aug. 2026 -- Present}
+
+    \resumeSubheading
+	{Iowa State University}{Ames, IA}
+	{Resident Assistant}{\textit{Aug. 2026 -- Present}}
       \resumeItemListStart
       \resumeItem{Managed a University residence hall floor of ethnically diverse undergraduate students}
       \resumeItem{Counseled students on various personal and academic issues to improve their well-being}
-      \resumeItem{Worked with a team of other Resident Assistants in an effort to improve the mental health of residents\\under the Know-Connect-Empower (KCE) model}
-      \resumeItem{Communicated with the Hall Council expectations, rules, and opportunities from the Department of Residence.}
+      % \resumeItem{Worked with a team of other Resident Assistants in an effort to improve the mental health of residents under the Know-Connect-Empower (KCE) model}
     \resumeItemListEnd
-    
-
+    \resumeSubheading
+    {Undergraduate Research}{Ames, IA}
+    {}{\textit{Dec. 2025 -- July 2026}}
+    \resumeItemListStart
+    \resumeItem{Developed a C\# procedural generator for icosahedral quasicrystal (IQC) structures with aerospace applications using the Leap71 PicoGK computational geometry library}
+    \resumeItem{Implemented the cut-and-project method, projecting a 6D hypercube lattice into 3D to produce aperiodic tilings}
+    \resumeItem{Focused on the Primal and Dual truss, as the dual truss shows the most promise with axial polarization}
+    \resumeItemListEnd
   \resumeSubHeadingListEnd
-
-
-%-----------PROJECTS-----------
 
 \section{PROJECTS}
     \resumeSubHeadingListStart
@@ -197,15 +209,16 @@
 
 
 %-----------EDUCATION-----------
+%-----------EDUCATION-----------
 \section {EDUCATION}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {Iowa State University}{Expected Graduation -- May 2029}
-      {Bachelor of Science in Electrical Engineering, Minor in Applied Mathematics}{Ames, IA}
+      {Iowa State University}{Expected May 2029}
+      {B.S. in Electrical Engineering, Minor in Applied Mathematics}{GPA: 3.22/4.00}
       	\resumeItemListStart
-    	\resumeItem {\textbf{Coursework}: Embedded Systems (C Programming), Ordinary \& Partial Differential Equations,\\ Multivariable Calculus, Digital Logic, Circuits}
+    	\resumeItem {\textbf{Coursework}: Embedded Systems (C Programming), Ordinary \& Partial Differential Equations, Multivariable Calculus, Digital Logic, Circuits}
         \resumeItem 
-            {\textbf{Research}: Developed a method of programmatically generating aperiodic crystalline structures \\ with aerospace engineering applications underneath Prof. Azadeh Sheidaei}
+            {\textbf{Research}: Built a C\# generator for icosahedral quasicrystal structures for aerospace applications under Prof. Azadeh Sheidaei, projecting a 6D hypercube into 3D (cut-and-project method) with the Leap71 PicoGK geometry library}
         \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -215,11 +228,10 @@
 \section{SKILLS}
  \begin{itemize}[leftmargin=0in, label={}]
     \small{\item{
-     \textbf{Technical Languages} {: Rust, C/C++, MATLAB, Verilog, C\#, Java, Apex, Python, Bash }\vspace{2pt} \\
-     \textbf{Tools}     {: Jira, GitHub, Linux, OPNSense, gdb, Neovim, Solidworks, StarRez, Workday}
+     \textbf{Technical Languages} {: Rust, C/C++, MATLAB, SystemVerilog, Verilog, C\#, Java, Apex, Python, Bash }\vspace{2pt} \\
+     \textbf{Tools}     {: Microsoft 365, Jira, GitHub, Linux, gdb, Neovim, Solidworks, iverilog, Quartus Prime, LTspice, KiCad, ngspice}
     }}
  \end{itemize}
 
 %-------------------------------------------
 \end{document}
-

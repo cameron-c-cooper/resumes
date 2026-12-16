@@ -1,0 +1,234 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% only for pdflatex
+% \input{glyphtounicode}
+
+% fontawesome
+\usepackage{fontawesome5}
+
+% fixed width
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% custom underilne
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+
+% custom font: helvetica-style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault} 
+%% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - serif
+% \titleformat{\section}{
+%   \vspace{2pt} \scshape \raggedright\large % header section
+% }{}{0em}{}[\color{black} \titlerule \vspace{-5pt}]
+
+% TODO EBSERIES
+% sans serif sections
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large % header section
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+
+% only for pdflatex
+% Ensure that generate pdf is machine readable/ATS parsable
+% \pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% CHANGED default leftmargin  0.15 in
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Cameron Cooper} \\ \vspace{5pt}
+    \small \faPhone* \texttt{816.492.4855} \hspace{1pt} $|$
+    \hspace{1pt} \faEnvelope \hspace{2pt} \texttt{cameron.c.cooper@protonmail.com} \hspace{1pt} $|$ 
+    \hspace{1pt} \faGithub \hspace{2pt} \texttt{\href{https://github.com/cameron-c-cooper}{cameron-c-cooper}} \hspace{1pt} $|$
+    \hspace{1pt} \faMapMarker* \hspace{2pt}\texttt{U.S. Citizen}
+    \\ \vspace{-3pt}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Holland 1916}{Kansas City, MO}
+      {DEV/IT Intern}{\textit{Jan. 2025 -- Aug. 2026}}
+      \resumeItemListStart
+        \resumeItem{Developed a test data framework to allow for efficient and safe replication of production data}
+        \resumeItem{Supported team in managing IT inventory and asset tracking systems for efficient resource allocation and increasing the efficiency at which problems were solved}
+         \resumeItem{Created documentation for DEV/IT procedures, ensuring consistency through a transition to new tools}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Iowa State University}{Ames, IA}
+      {Peer Mentor}{\textit{Jan. 2026 -- Present}}
+      \resumeItemListStart
+        \resumeItem{Led a lab section of students with the focus of developing their critical thinking}
+        \resumeItem{Collaborated with a team of other Peer Mentors to achieve a better
+        learning environment and best methods to work with individual students}
+    \resumeItemListEnd
+
+    \resumeSubheading
+	{Iowa State University}{Ames, IA}
+	{Resident Assistant}{\textit{Aug. 2026 -- Present}}
+      \resumeItemListStart
+      \resumeItem{Managed a University residence hall floor of ethnically diverse undergraduate students}
+      \resumeItem{Counseled students on various personal and academic issues to improve their well-being}
+      % \resumeItem{Worked with a team of other Resident Assistants in an effort to improve the mental health of residents under the Know-Connect-Empower (KCE) model}
+    \resumeItemListEnd
+    \resumeSubheading
+    {Undergraduate Research}{Ames, IA}
+    {}{\textit{Dec. 2025 -- July 2026}}
+    \resumeItemListStart
+    \resumeItem{Developed a C\# procedural generator for icosahedral quasicrystal (IQC) structures with aerospace applications using the Leap71 PicoGK computational geometry library}
+    \resumeItem{Implemented the cut-and-project method, projecting a 6D hypercube lattice into 3D to produce aperiodic tilings}
+    \resumeItem{Focused on the Primal and Dual truss, as the dual truss shows the most promise with axial polarization}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+
+
+%-----------PROJECTS-----------
+
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Radix-2 FFT on FPGA}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented a 256-point radix-2 Decimation in Time FFT in SystemVerilog on a Cyclone IV E FPGA (DE2-115)}
+	    \resumeItem{Designed 16-bit (Q1.15 format) fixed-point butterfly units on the FPGA's embedded multipliers, with twiddle factors in on-chip ROM and bit-reversed addressing}
+            \resumeItem{Verified against a Python golden reference with iverilog testbenches; met timing at 50 MHz, 26.3 $\mu$s per transform}
+          \resumeItemListEnd
+
+        \resumeProjectHeading
+          {\textbf{ARM Cortex M-4 Keyboard Firmware}}{}
+          \resumeItemListStart
+              \resumeItem{Developed keyboard firmware with USB and Bluetooth features on a baremetal nrf52840}
+            \resumeItem{Used minimal outside libraries/crates other than nrf-usbd and nrf-softdevice}
+            \resumeItem{Interrupts are used to wake the processor from sleep for better power management, reducing idle current consumption}
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+
+
+\section {EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Iowa State University}{Expected Graduation -- May 2029}
+      {Bachelor of Science in Electrical Engineering, Minor in Applied Mathematics}{Ames, IA}
+      	\resumeItemListStart
+    	\resumeItem {\textbf{Coursework}: Embedded Systems (C Programming), Ordinary \& Partial Differential Equations,\\ Multivariable Calculus, Digital Logic, Circuits}
+        \resumeItem 
+            {\textbf{Research}: Developed a method of programmatically generating aperiodic crystalline structures \\ with aerospace engineering applications underneath Prof. Azadeh Sheidaei}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Technical Languages} {: Rust, C/C++, MATLAB, Verilog, C\#, Java, Apex, Python, Bash }\vspace{2pt} \\
+     \textbf{Tools}     {: Jira, GitHub, Linux, OPNSense, gdb, Neovim, Solidworks, StarRez, Workday}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
+
